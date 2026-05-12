@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+    </ul>
+    <hr>
+    <h1 class="catalog-title">Каталог</h1>
+
+    <!-- Фильтр по категории (бренду) -->
+    <div class="filter-wrap">
+        <label for="filter">Фильтр по бренду:</label>
+        <select id="filter">
+            <option value="all">Все</option>
+            <option value="apple">Apple</option>
+            <option value="samsung">Samsung</option>
+            <option value="xiaomi">Xiaomi</option>
+        </select>
+    </div>
+
+    <!-- Карточки товаров с data-атрибутами (цена и категория) -->
+    <div class="catalog-grid">
+
+        <div class="card" data-price="129990" data-category="apple">
+            <a href="iphone.html" class="card-link">
+                <div class="card-img-wrap">
+                    <img src="img/iphone.jpg" alt="iPhone 17">
+                </div>
+                <div class="card-body">
+                    <p class="card-name">iPhone 17</p>
+                    <p class="card-price">129 990 руб.</p>
+                    <span class="card-btn">Подробнее</span>
+                </div>
+            </a>
+            <!-- Кнопка добавления в корзину -->
+            <button class="add-to-cart-btn" data-name="iPhone 17" data-price="129990">Добавить в корзину</button>
+        </div>
+
+        <div class="card" data-price="89990" data-category="samsung">
+            <a href="samsung.html" class="card-link">
+                <div class="card-img-wrap">
+                    <img src="img/samsung.jpg" alt="Samsung Galaxy S24">
+                </div>
+                <div class="card-body">
+                    <p class="card-name">Samsung Galaxy S24</p>
+                    <p class="card-price">89 990 руб.</p>
+                    <span class="card-btn">Подробнее</span>
+                </div>
+            </a>
+            <button class="add-to-cart-btn" data-name="Samsung Galaxy S24" data-price="89990">Добавить в корзину</button>
+        </div>
+
+        <div class="card" data-price="59990" data-category="xiaomi">
+            <a href="xiaomi.html" class="card-link">
+                <div class="card-img-wrap">
+                    <img src="img/xiaomi.jpg" alt="Xiaomi 14">
+                </div>
+                <div class="card-body">
+                    <p class="card-name">Xiaomi 14</p>
+                    <p class="card-price">59 990 руб.</p>
+                    <span class="card-btn">Подробнее</span>
+                </div>
+            </a>
+            <button class="add-to-cart-btn" data-name="Xiaomi 14" data-price="59990">Добавить в корзину</button>
+        </div>
+
+    </div>
+
+    <!-- Блок корзины -->
+    <div class="cart-section">
+        <h2>Корзина</h2>
+        <!-- Сюда будут добавляться товары из JavaScript -->
+        <ul id="cart-list"></ul>
+        <!-- Итоговая сумма -->
+        <p id="cart-total">Итого: 0 руб.</p>
+        <!-- Кнопки управления корзиной -->
+        <button id="pay-btn" class="cart-action-btn">Оплатить</button>
+        <button id="clear-btn" class="cart-action-btn cart-clear-btn">Очистить корзину</button>
+    </div>
+
+    <!-- Подключение скрипта перед закрывающим тегом body -->
+    <script src="script.js"></script>
+</body>
+</html>

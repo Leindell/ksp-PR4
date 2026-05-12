@@ -1,0 +1,311 @@
+
+body {
+    background-color: rgb(10, 5, 5);
+    color: rgb(230, 215, 215);
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 300;
+    margin: 0;
+    padding: 30px 50px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid rgb(120, 20, 20);
+    margin: 12px 0 30px 0;
+}
+
+ul.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 10px 0;
+}
+
+ul.menu li {
+    display: inline;
+    margin-right: 30px;
+}
+
+ul.menu li a {
+    color: rgb(210, 60, 60);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+ul.menu li a:hover {
+    color: rgb(255, 120, 120);
+}
+
+h1, h2 {
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    font-weight: 400;
+    background-color: rgb(160, 20, 20);
+    padding: 8px 14px;
+    border-radius: 3px;
+    letter-spacing: 1px;
+}
+
+h1.catalog-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 38px;
+    font-weight: 300;
+    font-style: italic;
+    letter-spacing: 4px;
+    color: rgb(255, 200, 200);
+    background: none;
+    padding: 0 0 16px 0;
+    margin: 0 0 40px 0;
+    border-bottom: 1px solid rgb(140, 20, 20);
+    border-radius: 0;
+}
+
+
+.catalog-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+.card {
+    background-color: rgb(20, 8, 8);
+    border: 1px solid rgb(100, 15, 15);
+    width: 260px;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.card:hover {
+    border-color: rgb(220, 50, 50);
+    transform: translateY(-4px);
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.card-img-wrap {
+    width: 260px;
+    height: 260px;
+    overflow: hidden;
+    background-color: rgb(15, 5, 5);
+}
+
+.card-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s;
+}
+
+.card:hover .card-img-wrap img {
+    transform: scale(1.04);
+}
+
+.card-body {
+    padding: 16px 18px 20px;
+    border-top: 1px solid rgb(100, 15, 15);
+}
+
+.card-name {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: rgb(245, 210, 210);
+    margin: 0 0 14px 0;
+    letter-spacing: 0.5px;
+    line-height: 22px;
+}
+
+.card-btn {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: rgb(210, 60, 60);
+    border-bottom: 1px solid rgb(160, 30, 30);
+    padding-bottom: 2px;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.card:hover .card-btn {
+    color: rgb(255, 120, 120);
+    border-color: rgb(220, 80, 80);
+}
+
+p.short-desc {
+    color: rgb(210, 170, 170);
+    font-size: 14px;
+    font-style: italic;
+    line-height: 16px;
+}
+
+p.full-desc {
+    color: rgb(225, 205, 205);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+}
+
+ul.specs {
+    list-style: none;
+    padding-left: 10px;
+}
+
+ul.specs li {
+    color: rgb(210, 160, 160);
+    font-size: 15px;
+    padding: 4px 0 4px 28px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='4' fill='rgb(180,30,30)'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 14px 14px;
+}
+
+
+a {
+    color: rgb(210, 60, 60);
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(255, 120, 120);
+    text-decoration: underline;
+}
+
+/* --- Стили для фильтра --- */
+.filter-wrap {
+    margin-bottom: 24px;
+}
+
+.filter-wrap label {
+    font-size: 14px;
+    margin-right: 10px;
+    color: rgb(210, 170, 170);
+}
+
+.filter-wrap select {
+    background-color: rgb(30, 12, 12);
+    color: rgb(230, 215, 215);
+    border: 1px solid rgb(100, 15, 15);
+    padding: 6px 12px;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* --- Стили для цены в карточке --- */
+.card-price {
+    color: rgb(255, 130, 130);
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0 0 10px 0;
+}
+
+/* --- Кнопка "Добавить в корзину" --- */
+.add-to-cart-btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(160, 20, 20);
+    color: rgb(255, 255, 255);
+    border: none;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: rgb(200, 40, 40);
+}
+
+/* --- Блок корзины --- */
+.cart-section {
+    margin-top: 40px;
+    padding: 20px;
+    border: 1px solid rgb(100, 15, 15);
+    background-color: rgb(20, 8, 8);
+}
+
+#cart-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px 0;
+}
+
+#cart-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid rgb(60, 10, 10);
+    font-size: 14px;
+    color: rgb(220, 200, 200);
+}
+
+#cart-total {
+    font-size: 16px;
+    font-weight: 500;
+    color: rgb(255, 180, 180);
+    margin: 16px 0;
+}
+
+/* --- Кнопки корзины (Оплатить, Очистить) --- */
+.cart-action-btn {
+    padding: 10px 24px;
+    background-color: rgb(160, 20, 20);
+    color: rgb(255, 255, 255);
+    border: none;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: background-color 0.3s;
+}
+
+.cart-action-btn:hover {
+    background-color: rgb(200, 40, 40);
+}
+
+.cart-clear-btn {
+    background-color: rgb(80, 15, 15);
+}
+
+.cart-clear-btn:hover {
+    background-color: rgb(120, 25, 25);
+}
+
+/* --- Кнопка "Удалить" товар из корзины --- */
+.remove-btn {
+    margin-left: 10px;
+    padding: 3px 10px;
+    background-color: rgb(80, 15, 15);
+    color: rgb(210, 170, 170);
+    border: none;
+    font-size: 11px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.remove-btn:hover {
+    background-color: rgb(140, 30, 30);
+}
+
+footer {
+    margin-top: 50px;
+    border-top: 1px solid rgb(80, 15, 15);
+    padding-top: 14px;
+    color: rgb(120, 60, 60);
+    font-size: 12px;
+    letter-spacing: 1px;
+}
